@@ -1,0 +1,8 @@
+# CoreML Conversion Requirements
+# Install with: pip install -r requirements_coreml.txt
+
+# Core ML conversion
+coremltools>=7.0
+
+# Include base requirements
+-r requirements.txt
